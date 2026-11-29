@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf2f8; 
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #d63384; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 8px 0;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    background: white;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border-top: 3px solid #2e8b57; 
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+button {
+    padding: 10px 18px;
+    background-color: #2e8b57; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 8px;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #226b42; 
+}
+
+input[type="text"] {
+    padding: 9px;
+    border: 1px solid #f3b6d4;
+    border-radius: 4px;
+    margin-right: 8px;
+}
+.choices-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.choice-box {
+    text-align: center;
+    background-color: #fce7f3;
+    border: 1px solid #fbcfe8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+.vs-text {
+    font-weight: bold;
+    font-size: 20px;
+    color: #d63384;
+}
+
+#result {
+    font-size: 18px;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+.scoreboard {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #f3b6d4;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2e8b57; 
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #666;
+}
