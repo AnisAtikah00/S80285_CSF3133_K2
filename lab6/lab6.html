@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hora Hore Quiz </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <header>
+      <h1>Web Development Quiz</h1>
+      <p>Test your knowledge before the timer runs out!</p>
+    </header>
+    <main id="quiz-section">
+      <div class="timer-bar">
+        Time Remaining: <span id="timer">15</span>s
+      </div>
+      <h2 id="question-text">Question</h2>
+      <div id="options-container" class="options">
+      </div>
+      <div id="feedback" class="feedback"></div>
+      <div class="controls">
+        <button id="submit-btn">Submit Answer</button>
+        <button id="next-btn" style="display: none;">Next Question</button>
+        <button id="restart-btn" style="display: none;">Restart Quiz</button>
+      </div>
+    </main>
+    <footer>
+      <p id="score-display">Current Score: 0</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

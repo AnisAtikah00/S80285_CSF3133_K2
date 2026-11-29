@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #fdf2f4; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #3b4238; 
+}
+
+.quiz-container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(232, 117, 138, 0.15);
+  border: 2px solid #fbcfe8;
+  overflow: hidden;
+}
+
+header {
+  background-color: #e8758a; 
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+header p {
+  font-size: 0.9rem;
+  opacity: 0.95;
+}
+
+main {
+  padding: 24px;
+}
+
+.timer-bar {
+  background-color: #ffe4e6; 
+  color: #be123c; 
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  border: 1px solid #fecdd3;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 18px;
+  line-height: 1.4;
+  color: #2f3e2e; 
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.option-label {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  border: 2px solid #d9e4d7; 
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #fafcfa;
+}
+
+.option-label:hover {
+  background-color: #f0f5ef; 
+  border-color: #7ea172;
+}
+
+.option-label input[type="radio"] {
+  margin-right: 12px;
+  transform: scale(1.2);
+  accent-color: #e8758a; 
+}
+
+.feedback {
+  font-weight: bold;
+  margin-bottom: 16px;
+  min-height: 24px;
+  font-size: 1rem;
+}
+
+.feedback.correct {
+  color: #4f7742; 
+}
+
+.feedback.incorrect {
+  color: #d64560; 
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#submit-btn {
+  background-color: #e8758a; 
+  color: white;
+}
+
+#submit-btn:hover {
+  background-color: #d65c73;
+}
+
+#submit-btn:disabled {
+  background-color: #f5b5c1;
+  cursor: not-allowed;
+}
+
+#next-btn, #restart-btn {
+  background-color: #7ea172; 
+  color: white;
+}
+
+#next-btn:hover, #restart-btn:hover {
+  background-color: #658759;
+}
+
+footer {
+  background-color: #f3f7f2;
+  border-top: 1px solid #d9e4d7;
+  padding: 16px 24px;
+  text-align: center;
+  font-weight: bold;
+  color: #4f7742;
+}
